@@ -1,0 +1,4 @@
+/builddir*/
+/install/
+/target/
+*.log
