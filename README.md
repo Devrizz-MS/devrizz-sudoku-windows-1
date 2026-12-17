@@ -46,3 +46,11 @@ GNOME Sudoku is distributed under
 [GPL-3.0-or-later](COPYING). Copyright and upstream author notices are retained.
 Devrizz Games’ work here is the Windows build configuration, packaging,
 branding, and local visual enhancements.
+
+## Windows edition developer
+
+This Windows edition is developed by **Muhammad Muzammil Sarfraz (MS)** for
+**Devrizz Games**.
+
+- Developer: [Muhammad Muzammil Sarfraz (MS)](https://www.linkedin.com/in/muzammil-sarfraz)
+- Company: [Devrizz Digitals](https://www.linkedin.com/in/devrizz-digitals)
